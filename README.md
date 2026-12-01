@@ -2,15 +2,15 @@
  
 My solutions to Meta Hacker Cup (formerly Facebook Hacker Cup) problems, written in Python 3.
  
-**64 problems solved**
+**65 problems solved**
  
 ## Structure
  
 The repo is organized by year, then round, then problem. For example, the most recently solved problem:
 
-- [2022](2022/)
-  - [Round 1](2022/Round%201/)
-    - [B1. Watering Well - Chapter 1 and B2. Watering Well - Chapter 2](2022/Round%201/B1.%20Watering%20Well%20-%20Chapter%201%20and%20B2.%20Watering%20Well%20-%20Chapter%202/)
+- [2015](2015/)
+  - [Qualification Round](2015/Qualification%20Round/)
+    - [A. Cooking the Books](2015/Qualification%20Round/A.%20Cooking%20the%20Books/)
  
 Each problem folder contains the solution script plus its input and output files. Every folder has a README describing the problem and approach.
  
@@ -22,7 +22,7 @@ Each problem folder contains the solution script plus its input and output files
 | [2012](2012/) | ~0.030s | 3 |
 | [2013](2013/) | ~0.003s | 1 |
 | [2014](2014/) | ~6.012s | 4 |
-| [2015](2015/) | ~0.008s | 1 |
+| [2015](2015/) | ~0.010s | 2 |
 | [2016](2016/) | ~51.073s | 2 |
 | [2017](2017/) | ~6.953s | 6 |
 | [2018](2018/) | ~0.670s | 7 |
@@ -31,7 +31,7 @@ Each problem folder contains the solution script plus its input and output files
 | [2021](2021/) | ~0.225s | 5 |
 | [2022](2022/) | ~48.660s | 10 |
 | [2025](2025/) | ~1.801s | 2 |
-| **Total** | **~201.212s** | **64** |
+| **Total** | **~201.214s** | **65** |
  
 ## Running
  
