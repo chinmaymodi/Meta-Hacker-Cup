@@ -6,6 +6,6 @@
 
 | Round | Total Time | Progress |
 |-------|-----------|----------|
-| [Qualification Round](Qualification%20Round/) | ~45.278s | 1/4 |
+| [Qualification Round](Qualification%20Round/) | ~45.390s | 2/4 |
 | [Round 1](Round%201/) | ~6.039s | 2/4 |
-| **Total** | **~51.317s** | **3/8** |
+| **Total** | **~51.429s** | **4/8** |
